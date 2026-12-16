@@ -1,0 +1,33 @@
+filename,species,stage,source_image,parasite_area_px,bbox_x,bbox_y,bbox_w,bbox_h,crop_size,stage_label_basis
+falciparum_ring_1.png,falciparum,ring stage,1305121398-0019-R.jpg,20406,1088,969,164,154,324x314,tag tunggal foto
+falciparum_ring_2.png,falciparum,ring stage,1305121398-0003-R.jpg,6356,1230,849,89,87,249x247,tag tunggal foto
+falciparum_ring_3.png,falciparum,ring stage,1305121398-0006-R.jpg,5786,1122,1014,89,84,249x244,tag tunggal foto
+falciparum_ring_4.png,falciparum,ring stage,1305121398-0007-R.jpg,5980,1325,1497,88,85,248x245,tag tunggal foto
+falciparum_trophozoite_1.png,falciparum,trophozoite stage,1305121398-0005-T.jpg,7788,1224,1056,108,92,268x252,tag tunggal foto
+falciparum_trophozoite_2.png,falciparum,trophozoite stage,1409191647-0008-T.jpg,6265,1087,890,90,88,250x248,tag tunggal foto
+falciparum_trophozoite_3.png,falciparum,trophozoite stage,1701151546-0008-R-T.jpg,3442,1142,499,68,70,228x230,tag tunggal foto
+falciparum_trophozoite_4.png,falciparum,trophozoite stage,1701151546-0015-R_T.jpg,4218,1466,888,73,87,233x247,tinjauan visual pada foto bertag campuran
+falciparum_schizont_1.png,falciparum,schizont stage,1305121398-0021-S.jpg,12820,1065,1034,146,173,306x333,tag tunggal foto
+falciparum_schizont_2.png,falciparum,schizont stage,1305121398-0010-S.jpg,8910,1198,1130,122,102,282x262,tag tunggal foto
+falciparum_schizont_3.png,falciparum,schizont stage,1305121398-0011-S.jpg,7219,1172,952,109,100,269x260,tag tunggal foto
+falciparum_schizont_4.png,falciparum,schizont stage,1305121398-0012-S.jpg,6575,1182,926,80,141,240x301,tag tunggal foto
+falciparum_gametocyte_1.png,falciparum,gametocyte stage,1603223711-0001-G.jpg,13037,1149,917,224,76,384x236,tag tunggal foto
+falciparum_gametocyte_2.png,falciparum,gametocyte stage,1603223711-0005-G.jpg,11314,1047,611,177,93,337x253,tag tunggal foto
+falciparum_gametocyte_3.png,falciparum,gametocyte stage,1603223711-0006-G.jpg,12070,1117,599,179,86,339x246,tag tunggal foto
+falciparum_gametocyte_4.png,falciparum,gametocyte stage,1603223711-0003-G_R.jpg,10744,1024,1331,191,117,351x277,tinjauan visual pada foto bertag campuran
+vivax_ring_1.png,vivax,ring stage,1709041080-0023-R.jpg,19802,1179,638,161,165,321x325,tag tunggal foto
+vivax_ring_2.png,vivax,ring stage,1703121298-0003-R.jpg,1647,1213,1099,50,51,210x211,tag tunggal foto
+vivax_ring_3.png,vivax,ring stage,1703121298-0004-R.jpg,10683,1097,435,123,113,283x273,tag tunggal foto
+vivax_ring_4.png,vivax,ring stage,1703121298-0005-R.jpg,1109,1007,1516,43,39,203x199,tag tunggal foto
+vivax_trophozoite_1.png,vivax,trophozoite stage,1709041080-0022-T.jpg,19309,1201,617,159,150,319x310,tag tunggal foto
+vivax_trophozoite_2.png,vivax,trophozoite stage,1709041080-0028-T.jpg,15025,1273,395,151,149,311x309,tag tunggal foto
+vivax_trophozoite_3.png,vivax,trophozoite stage,1709041080-0029-T.jpg,17881,982,1122,147,183,307x343,tag tunggal foto
+vivax_trophozoite_4.png,vivax,trophozoite stage,1709041080-0021-R_T.jpg,5085,1433,700,112,82,272x242,tinjauan visual pada foto bertag campuran
+vivax_schizont_1.png,vivax,schizont stage,1703121298-0002-S.jpg,19433,1141,879,141,162,301x322,tag tunggal foto
+vivax_schizont_2.png,vivax,schizont stage,1709041080-0031-S.jpg,25165,1189,706,183,179,343x339,tag tunggal foto
+vivax_schizont_3.png,vivax,schizont stage,1709041080-0035-S.jpg,21780,1380,577,167,201,327x361,tag tunggal foto
+vivax_schizont_4.png,vivax,schizont stage,1709041080-0032-S.jpg,29835,1286,740,183,185,343x345,tag tunggal foto
+vivax_gametocyte_1.png,vivax,gametocyte stage,1703121298-0008-G.jpg,21551,1389,823,176,223,336x383,tag tunggal foto
+vivax_gametocyte_2.png,vivax,gametocyte stage,1703121298-0010-G.jpg,20061,1581,694,155,175,315x335,tag tunggal foto
+vivax_gametocyte_3.png,vivax,gametocyte stage,1703121298-0016-G.jpg,28051,278,420,184,180,344x340,tag tunggal foto
+vivax_gametocyte_4.png,vivax,gametocyte stage,1703121298-0016-G.jpg,20942,1830,861,162,155,322x315,tag tunggal foto

@@ -1,0 +1,9 @@
+stadium,split,jumlah_citra,"Pixel if-else, ambang tetap 110",Otsu satu ambang,Otsu multilevel 3,"Adaptive, blok 35, C 5","k-means, 3 klaster"
+ring,train,4,0.5036,0.5562,0.4953,0.3933,0.5363
+ring,test,4,0.4734,0.2542,0.4793,0.3303,0.425
+trophozoite,train,4,0.3856,0.4665,0.394,0.2883,0.4364
+trophozoite,test,4,0.6688,0.8173,0.7419,0.5419,0.7469
+schizont,train,4,0.8712,0.8307,0.698,0.4576,0.7315
+schizont,test,4,0.7274,0.7797,0.7063,0.4548,0.7263
+gametocyte,train,4,0.5361,0.8876,0.8222,0.4094,0.8365
+gametocyte,test,4,0.4017,0.8503,0.8022,0.2985,0.8246

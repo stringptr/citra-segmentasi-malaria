@@ -1,0 +1,5 @@
+varian,split,dice,iou,precision,recall,rasio_luas,komponen,dekat_batas
+P0_Lab_b,train,0.6024,0.4642,0.9185,0.4809,0.5346,14.1875,0.0596
+P0_Lab_b,test,0.6824,0.5503,0.9163,0.5657,0.6193,10.625,0.0793
+P1_bg_correct,train,0.4291,0.2801,0.8679,0.2977,0.3764,18.5,0.0684
+P1_bg_correct,test,0.5194,0.3693,0.925,0.3791,0.4153,12.5625,0.0605
