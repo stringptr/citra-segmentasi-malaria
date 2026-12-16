@@ -1,0 +1,11 @@
+split,metode,dice,iou,precision,recall
+train,"Pixel if-else, ambang tetap 110",0.5741,0.4764,0.7704,0.6322
+train,Otsu satu ambang,0.6853,0.5604,0.67,0.7314
+train,Otsu multilevel 3,0.6024,0.4642,0.9381,0.4879
+train,"Adaptive, blok 35, C 5",0.3872,0.2478,0.6889,0.2697
+train,"k-means, 3 klaster",0.6351,0.4785,0.8683,0.5171
+test,"Pixel if-else, ambang tetap 110",0.5678,0.4492,0.6256,0.6161
+test,Otsu satu ambang,0.6754,0.5597,0.6439,0.6698
+test,Otsu multilevel 3,0.6824,0.5503,0.9482,0.5353
+test,"Adaptive, blok 35, C 5",0.4064,0.2635,0.6563,0.2693
+test,"k-means, 3 klaster",0.6807,0.5586,0.8764,0.5559
