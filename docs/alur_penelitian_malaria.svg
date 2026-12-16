@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="440" viewBox="0 0 1120 440">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 Z" fill="#475569"/>
+    </marker>
+    <style>
+      .h1 {
+        font-family: 'Inter', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif;
+        font-size: 23px;
+        font-weight: 700;
+        fill: #0F172A;
+      }
+      .subh1 {
+        font-family: 'Inter', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif;
+        font-size: 13.5px;
+        font-weight: 400;
+        fill: #64748B;
+      }
+      .ctitle {
+        font-family: 'Inter', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif;
+        font-size: 14.5px;
+        font-weight: 700;
+        fill: #0F172A;
+      }
+      .csub {
+        font-family: 'Inter', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif;
+        font-size: 12.2px;
+        font-weight: 400;
+        fill: #475569;
+      }
+      .darktitle {
+        font-family: 'Inter', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif;
+        font-size: 14.5px;
+        font-weight: 700;
+        fill: #FFFFFF;
+      }
+      .darksub {
+        font-family: 'Inter', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif;
+        font-size: 12.2px;
+        font-weight: 400;
+        fill: #CBD5E1;
+      }
+      .ref {
+        font-family: 'Inter', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif;
+        font-size: 12px;
+        fill: #475569;
+      }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1120" height="440" fill="#FFFFFF"/>
+
+  <!-- Header -->
+  <text x="28" y="38" class="h1">Alur Penelitian Segmentasi &amp; Ekstraksi Fitur Malaria</text>
+  <text x="28" y="58" class="subh1">Ringkasan 5 tahapan utama pada 32 crop MP-IDB (P. falciparum &amp; P. vivax)</text>
+
+  <!-- Outer Soft Container -->
+  <rect x="28" y="76" width="1064" height="316" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <!-- ==================== ROW 1 (Steps 1, 2, 3) ==================== -->
+  <!-- Card 1: Pemilihan Dataset (Blue) -->
+  <rect x="56" y="102" width="306" height="106" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.3"/>
+  <rect x="56" y="102" width="5" height="106" rx="2.5" fill="#2563EB"/>
+  <rect x="74" y="135" width="40" height="40" rx="8" fill="#DBEAFE"/>
+  <g transform="translate(82, 143)" stroke="#1D4ED8" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="2" width="20" height="20" rx="2.5"/>
+    <circle cx="8" cy="8" r="1.8"/>
+    <path d="M 22 16 L 16 10 L 6 20"/>
+  </g>
+  <text x="128" y="129" class="ctitle">1. Pemilihan Dataset</text>
+  <text x="128" y="149" class="csub">32 crop sel berbeda (MP-IDB)</text>
+  <text x="128" y="167" class="csub">4 stadium × 2 spesies</text>
+  <text x="128" y="185" class="csub">16 train / 16 test (per foto)</text>
+
+  <line x1="362" y1="155" x2="402" y2="155" stroke="#475569" stroke-width="1.7" marker-end="url(#arrow)"/>
+
+  <!-- Card 2: Preprocessing (Emerald) -->
+  <rect x="406" y="102" width="306" height="106" rx="10" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.3"/>
+  <rect x="406" y="102" width="5" height="106" rx="2.5" fill="#059669"/>
+  <rect x="424" y="135" width="40" height="40" rx="8" fill="#D1FAE5"/>
+  <g transform="translate(432, 143)" stroke="#047857" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="2" y1="6" x2="22" y2="6"/>
+    <circle cx="8" cy="6" r="2.2" fill="#D1FAE5"/>
+    <line x1="2" y1="13" x2="22" y2="13"/>
+    <circle cx="16" cy="13" r="2.2" fill="#D1FAE5"/>
+    <line x1="2" y1="20" x2="22" y2="20"/>
+    <circle cx="10" cy="20" r="2.2" fill="#D1FAE5"/>
+  </g>
+  <text x="478" y="129" class="ctitle">2. Preprocessing</text>
+  <text x="478" y="149" class="csub">Kumulatif (P0–P4) &amp; tunggal</text>
+  <text x="478" y="167" class="csub">Leave-one-out &amp; baseline gray</text>
+  <text x="478" y="185" class="csub">Kanal Lab b terbaik</text>
+
+  <line x1="712" y1="155" x2="752" y2="155" stroke="#475569" stroke-width="1.7" marker-end="url(#arrow)"/>
+
+  <!-- Card 3: Segmentasi (Emerald) -->
+  <rect x="756" y="102" width="306" height="106" rx="10" fill="#FFFFFF" stroke="#6EE7B7" stroke-width="1.3"/>
+  <rect x="756" y="102" width="5" height="106" rx="2.5" fill="#059669"/>
+  <rect x="774" y="135" width="40" height="40" rx="8" fill="#D1FAE5"/>
+  <g transform="translate(782, 143)" stroke="#047857" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="2" width="8" height="8" rx="1.5"/>
+    <rect x="14" y="2" width="8" height="8" rx="1.5"/>
+    <rect x="2" y="14" width="8" height="8" rx="1.5"/>
+    <rect x="14" y="14" width="8" height="8" rx="1.5"/>
+  </g>
+  <text x="828" y="129" class="ctitle">3. Segmentasi</text>
+  <text x="828" y="149" class="csub">5 metode pada kanal Lab b</text>
+  <text x="828" y="167" class="csub">Otsu 1 &amp; 3, Adaptive, k-means</text>
+  <text x="828" y="185" class="csub">Pixel if-else (Dice &amp; IoU)</text>
+
+  <!-- Connector Row 1 (Card 3) -> Row 2 (Card 4) -->
+  <path d="M 909 208 L 909 234 L 40 234 L 40 313 L 52 313" fill="none" stroke="#475569" stroke-width="1.7" marker-end="url(#arrow)"/>
+
+  <!-- ==================== ROW 2 (Steps 4, 5 & Summary) ==================== -->
+  <!-- Card 4: Region Filling (Violet) -->
+  <rect x="56" y="260" width="306" height="106" rx="10" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.3"/>
+  <rect x="56" y="260" width="5" height="106" rx="2.5" fill="#7C3AED"/>
+  <rect x="74" y="293" width="40" height="40" rx="8" fill="#EDE9FE"/>
+  <g transform="translate(82, 301)" stroke="#6D28D9" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 16 2 L 22 8 L 9 21 L 3 21 L 3 15 Z"/>
+    <line x1="13" y1="5" x2="19" y2="11"/>
+  </g>
+  <text x="128" y="287" class="ctitle">4. Region Filling</text>
+  <text x="128" y="307" class="csub">Area putih (Telea inpainting)</text>
+  <text x="128" y="325" class="csub">Inside fill lubang mask prediksi</text>
+  <text x="128" y="343" class="csub">Jaga statistik warna &amp; tekstur</text>
+
+  <line x1="362" y1="313" x2="402" y2="313" stroke="#475569" stroke-width="1.7" marker-end="url(#arrow)"/>
+
+  <!-- Card 5: Ekstraksi Fitur (Violet) -->
+  <rect x="406" y="260" width="306" height="106" rx="10" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.3"/>
+  <rect x="406" y="260" width="5" height="106" rx="2.5" fill="#7C3AED"/>
+  <rect x="424" y="293" width="40" height="40" rx="8" fill="#EDE9FE"/>
+  <g transform="translate(432, 301)" stroke="#6D28D9" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2" y="3" width="20" height="18" rx="2"/>
+    <line x1="2" y1="9" x2="22" y2="9"/>
+    <line x1="2" y1="15" x2="22" y2="15"/>
+    <line x1="9" y1="3" x2="9" y2="21"/>
+  </g>
+  <text x="478" y="287" class="ctitle">5. Ekstraksi Fitur</text>
+  <text x="478" y="307" class="csub">Bentuk, warna Lab, tekstur GLCM</text>
+  <text x="478" y="325" class="csub">Jalur mask acuan (GT)</text>
+  <text x="478" y="343" class="csub">Jalur mask prediksi (P0 vs Reinhard)</text>
+
+  <line x1="712" y1="313" x2="752" y2="313" stroke="#475569" stroke-width="1.7" marker-end="url(#arrow)"/>
+
+  <!-- Card 6: Temuan Utama (Dark Slate) -->
+  <rect x="756" y="260" width="306" height="106" rx="10" fill="#0F172A" stroke="#334155" stroke-width="1.4"/>
+  <rect x="774" y="293" width="40" height="40" rx="8" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+  <g transform="translate(782, 301)" stroke="#38BDF8" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="12" cy="5" rx="9" ry="3.5"/>
+    <path d="M 3 5 L 3 19 C 3 21 7 22.5 12 22.5 C 17 22.5 21 21 21 19 L 21 5"/>
+    <path d="M 3 12 C 3 14 7 15.5 12 15.5 C 17 15.5 21 14 21 12"/>
+  </g>
+  <text x="828" y="287" class="darktitle">Temuan Utama</text>
+  <text x="828" y="307" class="darksub"><tspan fill="#34D399" font-weight="700">●</tspan>  Lab b (P0) terbaik</text>
+  <text x="828" y="325" class="darksub"><tspan fill="#34D399" font-weight="700">●</tspan>  Otsu 1 ambang unggul</text>
+  <text x="828" y="343" class="darksub"><tspan fill="#A78BFA" font-weight="700">●</tspan>  Output: CSV metrik &amp; fitur</text>
+
+  <!-- Footer -->
+  <text x="28" y="420" class="ref"><tspan font-weight="700">Sumber:</tspan> <tspan font-style="italic">MP-IDB (Loddo et al., 2019); Notebook malaria_data_preprocessing.ipynb (branch feat/ian).</tspan></text>
+</svg>
