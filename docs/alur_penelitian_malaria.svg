@@ -88,9 +88,9 @@
     <circle cx="10" cy="20" r="2.2" fill="#D1FAE5"/>
   </g>
   <text x="478" y="129" class="ctitle">2. Preprocessing</text>
-  <text x="478" y="149" class="csub">Kumulatif (P0–P4) &amp; tunggal</text>
-  <text x="478" y="167" class="csub">Leave-one-out &amp; baseline gray</text>
-  <text x="478" y="185" class="csub">Kanal Lab b terbaik</text>
+  <text x="478" y="149" class="csub">Bertingkat (P0–P4)</text>
+  <text x="478" y="167" class="csub">Standalone (P0, S1–S4)</text>
+  <text x="478" y="185" class="csub">Evaluasi histogram &amp; Dice</text>
 
   <line x1="712" y1="155" x2="752" y2="155" stroke="#475569" stroke-width="1.7" marker-end="url(#arrow)"/>
 
@@ -105,9 +105,9 @@
     <rect x="14" y="14" width="8" height="8" rx="1.5"/>
   </g>
   <text x="828" y="129" class="ctitle">3. Segmentasi</text>
-  <text x="828" y="149" class="csub">5 metode pada kanal Lab b</text>
-  <text x="828" y="167" class="csub">Otsu 1 &amp; 3, Adaptive, k-means</text>
-  <text x="828" y="185" class="csub">Pixel if-else (Dice &amp; IoU)</text>
+  <text x="828" y="149" class="csub">2 varian Otsu pada P0 &amp; S4</text>
+  <text x="828" y="167" class="csub">Otsu 1 ambang vs Multilevel 3</text>
+  <text x="828" y="185" class="csub">Trade-off Precision &amp; Recall</text>
 
   <!-- Connector Row 1 (Card 3) -> Row 2 (Card 4) -->
   <path d="M 909 208 L 909 234 L 40 234 L 40 313 L 52 313" fill="none" stroke="#475569" stroke-width="1.7" marker-end="url(#arrow)"/>
@@ -122,9 +122,9 @@
     <line x1="13" y1="5" x2="19" y2="11"/>
   </g>
   <text x="128" y="287" class="ctitle">4. Region Filling</text>
-  <text x="128" y="307" class="csub">Area putih (Telea inpainting)</text>
-  <text x="128" y="325" class="csub">Inside fill lubang mask prediksi</text>
-  <text x="128" y="343" class="csub">Jaga statistik warna &amp; tekstur</text>
+  <text x="128" y="307" class="csub">Morphological hole filling</text>
+  <text x="128" y="325" class="csub">Tutup lubang internal mask</text>
+  <text x="128" y="343" class="csub">Uji Wilcoxon sebelum/sesudah</text>
 
   <line x1="362" y1="313" x2="402" y2="313" stroke="#475569" stroke-width="1.7" marker-end="url(#arrow)"/>
 
@@ -139,9 +139,9 @@
     <line x1="9" y1="3" x2="9" y2="21"/>
   </g>
   <text x="478" y="287" class="ctitle">5. Ekstraksi Fitur</text>
-  <text x="478" y="307" class="csub">Bentuk, warna Lab, tekstur GLCM</text>
-  <text x="478" y="325" class="csub">Jalur mask acuan (GT)</text>
-  <text x="478" y="343" class="csub">Jalur mask prediksi (P0 vs Reinhard)</text>
+  <text x="478" y="307" class="csub">13 fitur: bentuk, Lab, GLCM</text>
+  <text x="478" y="325" class="csub">Matriks korelasi (redundansi)</text>
+  <text x="478" y="343" class="csub">Pembanding Pf vs Pv</text>
 
   <line x1="712" y1="313" x2="752" y2="313" stroke="#475569" stroke-width="1.7" marker-end="url(#arrow)"/>
 
@@ -154,9 +154,9 @@
     <path d="M 3 12 C 3 14 7 15.5 12 15.5 C 17 15.5 21 14 21 12"/>
   </g>
   <text x="828" y="287" class="darktitle">Temuan Utama</text>
-  <text x="828" y="307" class="darksub"><tspan fill="#34D399" font-weight="700">●</tspan>  Lab b (P0) terbaik</text>
+  <text x="828" y="307" class="darksub"><tspan fill="#34D399" font-weight="700">●</tspan>  Lab b &amp; Reinhard unggul</text>
   <text x="828" y="325" class="darksub"><tspan fill="#34D399" font-weight="700">●</tspan>  Otsu 1 ambang unggul</text>
-  <text x="828" y="343" class="darksub"><tspan fill="#A78BFA" font-weight="700">●</tspan>  Output: CSV metrik &amp; fitur</text>
+  <text x="828" y="343" class="darksub"><tspan fill="#A78BFA" font-weight="700">●</tspan>  Region fill naikkan Dice</text>
 
   <!-- Footer -->
   <text x="28" y="420" class="ref"><tspan font-weight="700">Sumber:</tspan> <tspan font-style="italic">MP-IDB (Loddo et al., 2019); Notebook malaria_data_preprocessing.ipynb (branch feat/ian).</tspan></text>
